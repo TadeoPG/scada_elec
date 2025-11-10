@@ -1,0 +1,49 @@
+{
+    "admin": {
+        "nombre_completo": "Administrador Principal",
+        "email": "admin@sistema.com",
+        "password": "admin123",
+        "role": "administrador",
+        "nivel_acceso": "completo",
+        "permisos": [
+            "dashboard",
+            "historial",
+            "excel",
+            "configuracion",
+            "reportes",
+            "usuarios"
+        ],
+        "horario_acceso": "00:00-23:59",
+        "fecha_creacion": "30/10/2025 01:31:37",
+        "activo": true
+    },
+    "oscar": {
+        "nombre_completo": "oscar zegarra",
+        "username": "oscar",
+        "email": "oscar@sistemas.com",
+        "password": "oscar123",
+        "role": "operador",
+        "permisos": [
+            "dashboard",
+            "historial",
+            "excel",
+            "reportes"
+        ],
+        "fecha_creacion": "30/10/2025 17:29:07",
+        "activo": true
+    },
+    "oscar1": {
+        "nombre_completo": "oscarxxx",
+        "username": "oscar1",
+        "email": "oscar@sistemas.com",
+        "password": "oscar123",
+        "role": "supervisor",
+        "permisos": [
+            "dashboard",
+            "historial",
+            "reportes"
+        ],
+        "fecha_creacion": "30/10/2025 20:55:26",
+        "activo": true
+    }
+}

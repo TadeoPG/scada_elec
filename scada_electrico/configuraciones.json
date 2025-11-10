@@ -1,0 +1,71 @@
+{
+    "potencia": {
+        "total": {
+            "minimo": "10",
+            "maximo": "1000",
+            "deseado": "700"
+        },
+        "activa": {
+            "minimo": "100",
+            "maximo": "800",
+            "deseado": "6000"
+        },
+        "reactiva": {
+            "minimo": "14",
+            "maximo": "800",
+            "deseado": "700"
+        }
+    },
+    "frecuencia": {
+        "principal": {
+            "minimo": "35.5",
+            "maximo": "40.5",
+            "deseado": "70"
+        },
+        "desviacion": "0.8"
+    },
+    "voltaje": {
+        "total": {
+            "minimo": "150",
+            "maximo": "300",
+            "deseado": "230"
+        },
+        "fase_a": {
+            "minimo": "210",
+            "maximo": "250",
+            "deseado": "230"
+        },
+        "fase_b": {
+            "minimo": "210",
+            "maximo": "250",
+            "deseado": "230"
+        },
+        "fase_c": {
+            "minimo": "210",
+            "maximo": "250",
+            "deseado": "230"
+        }
+    },
+    "corriente": {
+        "total": {
+            "minimo": "0",
+            "maximo": "1000",
+            "deseado": "650"
+        },
+        "fase_a": {
+            "minimo": "0",
+            "maximo": "350",
+            "deseado": "220"
+        },
+        "fase_b": {
+            "minimo": "0",
+            "maximo": "350",
+            "deseado": "240"
+        },
+        "fase_c": {
+            "minimo": "0",
+            "maximo": "350",
+            "deseado": "190"
+        }
+    }
+}

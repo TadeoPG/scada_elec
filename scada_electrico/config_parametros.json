@@ -1,0 +1,74 @@
+{
+    "potencia": {
+        "total": {
+            "min": 0,
+            "max": 1000,
+            "deseado": 650
+        },
+        "activa": {
+            "min": 0,
+            "max": 800,
+            "deseado": 520
+        },
+        "reactiva": {
+            "min": 0,
+            "max": 800,
+            "deseado": 520
+        }
+    },
+    "frecuencia": {
+        "frecuencia": {
+            "min": 59.5,
+            "max": 60.5,
+            "deseado": 60.0
+        },
+        "desviacion": {
+            "max_desviacion": 0.5,
+            "calidad_estado": "optima"
+        }
+    },
+    "voltaje": {
+        "total": {
+            "min": 210,
+            "max": 250,
+            "deseado": 230
+        },
+        "fase_a": {
+            "min": 210,
+            "max": 250,
+            "deseado": 230
+        },
+        "fase_b": {
+            "min": 210,
+            "max": 250,
+            "deseado": 230
+        },
+        "fase_c": {
+            "min": 210,
+            "max": 250,
+            "deseado": 230
+        }
+    },
+    "corriente": {
+        "total": {
+            "min": 0,
+            "max": 1000,
+            "deseado": 650
+        },
+        "fase_a": {
+            "min": 0,
+            "max": 350,
+            "deseado": 220
+        },
+        "fase_b": {
+            "min": 0,
+            "max": 350,
+            "deseado": 240
+        },
+        "fase_c": {
+            "min": 0,
+            "max": 350,
+            "deseado": 190
+        }
+    }
+}
